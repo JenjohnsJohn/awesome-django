@@ -1,0 +1,18 @@
+[
+  {
+    "name": "docs.djangoproject.com",
+    "url": "https://docs.djangoproject.com/"
+  },
+  {
+    "name": "www.django-rest-framework.org",
+    "url": "https://www.django-rest-framework.org/"
+  },
+  {
+    "name": "pytest-django.readthedocs.io",
+    "url": "https://pytest-django.readthedocs.io/"
+  },
+  {
+    "name": "django-filter.readthedocs.io",
+    "url": "https://django-filter.readthedocs.io/"
+  }
+]
